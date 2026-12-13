@@ -1,67 +1,11 @@
-<h1 align="center">Hey 👋, ULF here! What’s up?</h1>
-
-###
-
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="60" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" height="60" alt="swift logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="60" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="60" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" height="60" alt="godot logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="60" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="60" alt="mysql logo"  />
+  <img src="https://raw.githubusercontent.com/U-LF/U-LF/output/terminal.svg" width="100%" alt="ULF's terminal. neofetch: game developer, motto: automate it the 2nd time. Automations: stellaris-overseer turns a save file into a dashboard, controller-manager turns a keyboard into 4 gamepads, forest-fire-sim, and a merged OpenFront patch that turns 40 clicks into 1. A snake sweeps through the last year of contributions month by month. I automate the things I'm too lazy to do.">
 </div>
 
-###
+**Open a pane:** [stellaris-overseer](https://github.com/U-LF/Stellaris-Overseer) · [forest-fire-simulation](https://github.com/U-LF/forest-fire-simulation) · [controller-manager](https://github.com/U-LF/xbox360-and-PS4-virtual-controller-manager) · [openfront #4640](https://github.com/openfrontio/OpenFrontIO/pull/4640)
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/muhammad-abdullah-akram-b21560266" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://discordapp.com/users/_ulf_" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-  </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abdullahakram106@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
-  </a>
-</div>
+I also build game systems in Godot: input rebinding, controller glyphs, HUDs, in-game economies and networking.
 
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=U-LF&theme=dracula&hide_border=false"  />
-  <br><br>
-  <img src="https://github-profile-trophy.screw-hand.vercel.app/?username=u-lf&rank=-UNKNOWN,-C&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false" alt="trophy graph"  />
-</div>
-
-###
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/U-LF/U-LF/output/snake.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/U-LF/U-LF/output/snake.svg">
-  <img alt="snake animation" src="https://raw.githubusercontent.com/U-LF/U-LF/output/snake.svg">
-</picture>
-
-###
-
-
-
-
-
-
-
-
+<a href="https://www.linkedin.com/in/muhammad-abdullah-akram-b21560266"><img src="assets/linkedin.svg" height="28" alt="LinkedIn"></a>
+<a href="https://discordapp.com/users/_ulf_"><img src="assets/discord.svg" height="28" alt="Discord"></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=abdullahakram106@gmail.com"><img src="assets/email.svg" height="28" alt="Email"></a>
